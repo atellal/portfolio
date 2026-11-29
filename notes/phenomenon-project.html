@@ -1,18 +1,18 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The PHENOMENON Project — Azeddine Tellal</title>
 <meta name="description" content="Laser manufacturing of 3D nanostructured optics using advanced photochemistry.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>
-:root{--bg:#070b16;--bg-soft:#0d1322;--bg-card:#111829;--ink:#eef1f8;--ink-dim:#aab3c9;--ink-faint:#6f7894;--amber:#ff8a4c;--amber-soft:#ffb27a;--cyan:#4fd6e6;--violet:#9d8cff;--line:rgba(255,255,255,.08);--line-bright:rgba(255,255,255,.16);--maxw:760px}
+:root{--bg:#f4f7ff;--bg-soft:#eef2ff;--bg-card:#ffffff;--ink:#0f172a;--ink-dim:#334155;--ink-faint:#64748b;--amber:#c2770a;--amber-soft:#d97706;--cyan:#0284c7;--violet:#6d28d9;--line:rgba(15,23,42,.09);--line-bright:rgba(15,23,42,.18);--maxw:760px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;font-weight:300;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-::selection{background:var(--amber);color:#0b0b0b}
+::selection{background:var(--amber);color:#fff}
 a{color:var(--amber)}
-.field{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(55vw 55vw at 85% -10%,rgba(255,138,76,.14),transparent 60%),radial-gradient(50vw 50vw at -5% 12%,rgba(79,214,230,.09),transparent 60%),radial-gradient(60vw 50vw at 50% 115%,rgba(157,140,255,.10),transparent 60%)}
-.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);background:linear-gradient(to bottom,rgba(7,11,22,.9),rgba(7,11,22,.4));border-bottom:1px solid var(--line)}
+.field{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(55vw 55vw at 85% -10%,rgba(29,78,216,.07),transparent 60%),radial-gradient(50vw 50vw at -5% 12%,rgba(2,132,199,.05),transparent 60%),radial-gradient(60vw 50vw at 50% 115%,rgba(217,119,6,.07),transparent 60%)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.02;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);background:rgba(244,247,255,.92);border-bottom:1px solid var(--line)}
 .nav-in{max-width:920px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between}
 .brand{font-family:'Fraunces',serif;font-weight:500;font-size:1.05rem}
 .brand b{color:var(--amber);font-weight:600}
@@ -20,7 +20,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);ba
 .back:hover{color:var(--amber)}
 .banner{position:relative;z-index:2;width:100%;height:300px;overflow:hidden;margin-top:0}
 .banner img{width:100%;height:100%;object-fit:cover;opacity:.55}
-.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(7,11,22,.45),var(--bg) 96%)}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(244,247,255,.3),var(--bg) 96%)}
 .banner-cap{position:absolute;left:0;right:0;bottom:14px;z-index:3;text-align:center;font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.1em;color:var(--ink-faint);font-style:normal}
 .article{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:50px 28px 100px}
 .kicker{font-family:'JetBrains Mono',monospace;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin-bottom:22px;display:flex;align-items:center;gap:12px}
